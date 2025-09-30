@@ -1,0 +1,5 @@
+{
+  "name": "Pageva",
+  "description": "Pageva is an AI-powered application that generates complete, functional websites from a single text prompt using the Gemini API. It provides a live preview and the full project source code.",
+  "requestFramePermissions": []
+}
